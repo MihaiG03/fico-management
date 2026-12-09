@@ -68,3 +68,7 @@ company name written into the executable metadata. The `.spec` files can also be
 
 This is a portfolio project, not financial advice. FICO is a trademark of Fair Isaac Corporation; this project
 is not affiliated with FICO, Biroul de Credit, ANAF or BNR.
+
+## License
+
+All rights reserved. The source is published for portfolio purposes only; no permission is granted to copy, modify or redistribute it.
